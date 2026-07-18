@@ -135,15 +135,15 @@ section { padding: 6rem var(--side-pad); }
 .vid-card.featured .vid-badge { font-size: 0.55rem; }
 
 /* ── BREATHE (Segment 01): horizontal main + vertical highlights ── */
-.breathe-main { margin-bottom: 1.5px; }
-.breathe-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--surface-low); }
+.breathe-main { margin-bottom: 14px; }
+.breathe-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; background: var(--surface-low); }
 
 /* ── 309 TALKS (Segment 02): larger vertical main + 3 smaller vertical highlights ── */
-.talks-main-wrap { max-width: 420px; margin: 0 auto 1.5px; }
-.talks-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--surface-low); max-width: 900px; margin: 0 auto; }
+.talks-main-wrap { max-width: 420px; margin: 0 auto 14px; }
+.talks-highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; background: var(--surface-low); max-width: 900px; margin: 0 auto; }
 
 /* ── OTHER PROJECTS (Segment 03): mixed grid ── */
-.other-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.5px; background: var(--surface-low); }
+.other-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; background: var(--surface-low); }
 .other-card.vertical { grid-column: span 3; }
 .other-card.horizontal { grid-column: span 6; }
 
@@ -185,6 +185,8 @@ footer { background: var(--surface); padding: 3rem var(--side-pad) 2rem; border-
 @media (max-width: 768px) {
   :root { --side-pad: 1.25rem; }
   .nav-inner { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .nav-logo img { height: 48px !important; }
+  .logo-wordmark sub { font-size: 0.6rem; }
 
   .page-hero { padding: 11.75rem 1.25rem 3.5rem; }
   .hero-slash, .hero-slash-2 { display: none; }
@@ -317,7 +319,7 @@ footer { background: var(--surface); padding: 3rem var(--side-pad) 2rem; border-
     <div class="footer-meta">
       <div class="footer-meta-item">Dar es Salaam · East Africa</div>
       <div class="footer-meta-item">riccobsentertainment@gmail.com</div>
-      <div class="footer-meta-item">+255 738 845 090/+255 782 544 123</div>
+      <div class="footer-meta-item">+255 738 845 090</div>
     </div>
     <div class="footer-legal">© 2026 Riccobs Entertainment</div>
   </div>
@@ -377,14 +379,14 @@ const VIDEO_DATA = {
   // orientation: "vertical" or "horizontal" — order matters (see note below)
   // ── SLOTS 9–16 of 18 — Other Projects (8 videos) ──
   otherProjects: [
-    { id: "0Yr3RPQz27c", title: "",        orientation: "vertical" },   // SLOT 9
-    { id: "SSFzKkB4EF8", title: "",    orientation: "vertical" },  // SLOT 10
-    { id: "gKGC9xBVgDI", title: "",    orientation: "horizontal" },// SLOT 11
-    { id: "8QOO10UpbXk", title: "",        orientation: "horizontal" },// SLOT 12
-    { id: "wwSPM4XXif4", title: "", orientation: "horizontal" },// SLOT 13
-    { id: "3yBQg5UYNmM", title: "",        orientation: "horizontal" },// SLOT 14
-    { id: "", title: "",     orientation: "horizontal" },// SLOT 15
-    { id: "", title: "",        orientation: "horizontal" } // SLOT 16
+    { id: "0Yr3RPQz27c", title: "Kisa na Mlo — Trailer",        orientation: "vertical" },   // SLOT 9
+    { id: "SSFzKkB4EF8", title: "Brand Campaign — Highlight",    orientation: "vertical" },  // SLOT 10
+    { id: "gKGC9xBVgDI", title: "Untitled Feature — Trailer",    orientation: "horizontal" },// SLOT 11
+    { id: "8QOO10UpbXk", title: "Drama Series — Trailer",        orientation: "horizontal" },// SLOT 12
+    { id: "wwSPM4XXif4", title: "Factual Documentary — Trailer", orientation: "horizontal" },// SLOT 13
+    { id: "3yBQg5UYNmM", title: "Comedy Series — Teaser",        orientation: "horizontal" },// SLOT 14
+    { id: "", title: "Corporate / Brand Content",     orientation: "horizontal" },// SLOT 15
+    { id: "", title: "Riccobs Podcast — Clip",        orientation: "horizontal" } // SLOT 16
   ]
 };
 
